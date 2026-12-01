@@ -23,6 +23,14 @@ NFW dark matter halo.
 
 ## Example result: NGC 2403
 
+<p align="center">
+  <img src="figures/NGC2403_image.jpg" alt="NGC 2403 imaged by the Subaru Telescope" width="450"><br>
+  <sub>NGC 2403 imaged by the Subaru Telescope. Image credit: National Astronomical Observatory of Japan (NAOJ) [<a href="#ref-naoj">4</a>]</sub>
+</p>
+
+NGC 2403 is a spiral galaxy about 12 million light-years away, in the direction of the
+constellation Camelopardalis [[4](#ref-naoj), [5](#ref-nasa)].
+
 | Quantity (outermost point, r = 20.87 kpc) | Value |
 |---|---|
 | Observed velocity | 134.00 km/s |
@@ -38,16 +46,18 @@ NFW dark matter halo.
 ```
 ├── dark_matter_rotation_curves.ipynb   # Main analysis notebook
 ├── data/                               # SPARC *_rotmod.dat files
-├── figures/                            # Generated plots
+├── figures/                            # Generated plots and galaxy images
 ├── requirements.txt
 └── LICENSE
 ```
 
 ## References
 
-- Lelli, F., McGaugh, S. S., & Schombert, J. M. (2016). *SPARC: Mass Models for 175 Disk Galaxies.* AJ, 152, 157.
-- McGaugh, S. S., & Schombert, J. M. (2014). AJ, 148, 77.
-- Navarro, J. F., Frenk, C. S., & White, S. D. M. (1996). ApJ, 462, 563.
+1. Lelli, F., McGaugh, S. S., & Schombert, J. M. (2016). *SPARC: Mass Models for 175 Disk Galaxies.* AJ, 152, 157.
+2. McGaugh, S. S., & Schombert, J. M. (2014). AJ, 148, 77.
+3. Navarro, J. F., Frenk, C. S., & White, S. D. M. (1996). ApJ, 462, 563.
+4. <a id="ref-naoj"></a>National Astronomical Observatory of Japan (NAOJ). *Subaru Telescope image of NGC 2403* (Weekly Gallery, 25 April 2017). https://www.nao.ac.jp/en/gallery/weekly/2017/20170425-subaru.html
+5. <a id="ref-nasa"></a>NASA Science. *Caldwell 7 (NGC 2403)*, Hubble's Caldwell Catalog. https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-7/
 
 ## License
 
